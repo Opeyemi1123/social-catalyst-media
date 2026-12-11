@@ -1,5 +1,5 @@
 """Social Catalyst flyer generator. 1080x1350 (4:5), brand palette."""
-import sys, json
+import sys, os, json
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 W, H = 1080, 1350
@@ -26,11 +26,16 @@ def bg_dark():
     g.ellipse((-350, -300, 800, 700), fill=OXBLOOD); g.ellipse((500, 900, 1500, 1800), fill=(90, 12, 24))
     return Image.blend(bg, glow.filter(ImageFilter.GaussianBlur(200)), 0.6)
 
-def brand(d, light=False):
-    c = INK if light else WHITE
-    for i, y in enumerate([92, 108, 124]):
-        d.rounded_rectangle((70, y, 70 + 70 - i * 18, y + 6), 3, fill=CRIMSON)
-    d.text((160, 86), "SOCIAL CATALYST", font=font(BOLD, 30), fill=c)
+LOGO_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets", "brand")
+
+def brand(img, light=False):
+    """Official Social Catalyst logo, top-left. Required on every flyer: fails loudly if missing."""
+    path = os.path.join(LOGO_DIR, "logo-horizontal-color.png" if light else "logo-horizontal-white.png")
+    if not os.path.exists(path):
+        sys.exit("ERROR: logo missing at " + path + " - never render a flyer without the logo")
+    logo = Image.open(path).convert("RGBA")
+    h = 92; logo = logo.resize((round(logo.width * h / logo.height), h), Image.LANCZOS)
+    img.paste(logo, (60, 64), logo)
 
 def footer(d, light=False):
     c = (90, 90, 90) if light else (190, 190, 190)
@@ -47,7 +52,7 @@ def pill(d, x, y, text, f, fg, bgc, pad=(26, 12)):
 
 def tips(spec):
     """Dark flyer: label, headline, numbered points, CTA."""
-    img = bg_dark(); d = ImageDraw.Draw(img); brand(d)
+    img = bg_dark(); brand(img); d = ImageDraw.Draw(img)
     y = pill(d, 70, 210, spec["label"], font(BOLD, 28), WHITE, CRIMSON) + 40
     hf = font(BOLD, spec.get("hsize", 86))
     for i, line in enumerate(wrap(d, spec["headline"], hf, 940)):
@@ -68,7 +73,7 @@ def tips(spec):
 def quote(spec):
     """Light flyer: one bold statement with crimson block."""
     img = Image.new("RGB", (W, H), (246, 244, 244)); d = ImageDraw.Draw(img)
-    d.rectangle((0, 0, 24, H), fill=CRIMSON); brand(d, light=True)
+    d.rectangle((0, 0, 24, H), fill=CRIMSON); brand(img, light=True)
     y = pill(d, 70, 210, spec["label"], font(BOLD, 28), WHITE, INK) + 60
     hf = font(BOLD, spec.get("hsize", 92))
     lines = wrap(d, spec["headline"], hf, 940)
