@@ -1,5 +1,5 @@
 """Social Catalyst flyer generator. 1080x1350 (4:5), brand palette."""
-import sys, os, json
+import sys, json
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 W, H = 1080, 1350
@@ -26,16 +26,13 @@ def bg_dark():
     g.ellipse((-350, -300, 800, 700), fill=OXBLOOD); g.ellipse((500, 900, 1500, 1800), fill=(90, 12, 24))
     return Image.blend(bg, glow.filter(ImageFilter.GaussianBlur(200)), 0.6)
 
-LOGO_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets", "brand")
-
-def brand(img, light=False):
-    """Official Social Catalyst logo, top-left. Required on every flyer: fails loudly if missing."""
-    path = os.path.join(LOGO_DIR, "logo-horizontal-color.png" if light else "logo-horizontal-white.png")
-    if not os.path.exists(path):
-        sys.exit("ERROR: logo missing at " + path + " - never render a flyer without the logo")
-    logo = Image.open(path).convert("RGBA")
-    h = 92; logo = logo.resize((round(logo.width * h / logo.height), h), Image.LANCZOS)
-    img.paste(logo, (60, 64), logo)
+import os
+LOGO_DIR = os.path.dirname(os.path.abspath(__file__)) + "/"
+def brand(d, light=False):
+    """Paste the official Social Catalyst horizontal logo (white on dark, colour on light)."""
+    f = LOGO_DIR + ("logo-horizontal-color.png" if light else "logo-horizontal-white.png")
+    lg = Image.open(f).convert("RGBA"); w = 440; lg = lg.resize((w, int(lg.height * w / lg.width)), Image.LANCZOS)
+    d._image.paste(lg, (64, 80), lg)
 
 def footer(d, light=False):
     c = (90, 90, 90) if light else (190, 190, 190)
@@ -52,7 +49,7 @@ def pill(d, x, y, text, f, fg, bgc, pad=(26, 12)):
 
 def tips(spec):
     """Dark flyer: label, headline, numbered points, CTA."""
-    img = bg_dark(); brand(img); d = ImageDraw.Draw(img)
+    img = bg_dark(); d = ImageDraw.Draw(img); brand(d)
     y = pill(d, 70, 210, spec["label"], font(BOLD, 28), WHITE, CRIMSON) + 40
     hf = font(BOLD, spec.get("hsize", 86))
     for i, line in enumerate(wrap(d, spec["headline"], hf, 940)):
@@ -73,7 +70,7 @@ def tips(spec):
 def quote(spec):
     """Light flyer: one bold statement with crimson block."""
     img = Image.new("RGB", (W, H), (246, 244, 244)); d = ImageDraw.Draw(img)
-    d.rectangle((0, 0, 24, H), fill=CRIMSON); brand(img, light=True)
+    d.rectangle((0, 0, 24, H), fill=CRIMSON); brand(d, light=True)
     y = pill(d, 70, 210, spec["label"], font(BOLD, 28), WHITE, INK) + 60
     hf = font(BOLD, spec.get("hsize", 92))
     lines = wrap(d, spec["headline"], hf, 940)
