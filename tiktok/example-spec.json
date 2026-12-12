@@ -1,0 +1,58 @@
+{
+ "out": "sc-tiktok-2026-12-11-visitors-no-sales.mp4",
+ "voice": "voice.mp3",
+ "scenes": [
+  {
+   "type": "hook",
+   "label": "Business owners",
+   "lines": [
+    "Your page gets",
+    "visitors..."
+   ],
+   "accent": [
+    "but nobody",
+    "buys?"
+   ],
+   "say": "Your page gets visitors... but nobody buys. Here's why."
+  },
+  {
+   "type": "point",
+   "num": "01",
+   "title": [
+    "They can't tell",
+    "what you do"
+   ],
+   "body": "Say who you help and how, in 3 seconds.",
+   "say": "One. They can't tell what you do in three seconds. Your bio should say who you help, and how."
+  },
+  {
+   "type": "point",
+   "num": "02",
+   "title": [
+    "No clear",
+    "next step"
+   ],
+   "body": "Every post needs ONE action: buy, book or message.",
+   "say": "Two. There's no clear next step. Every post needs one action: buy, book, or send a message."
+  },
+  {
+   "type": "point",
+   "num": "03",
+   "title": [
+    "No proof"
+   ],
+   "body": "Show reviews, results and real customers.",
+   "say": "Three. There's no proof. Show reviews, results, and real customers. People trust people."
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Fix these 3",
+    "this week."
+   ],
+   "button": "Follow for daily growth tips",
+   "say": "Fix these three this week, and follow Social Catalyst for more business growth tips."
+  }
+ ],
+ "words": "words.json"
+}
