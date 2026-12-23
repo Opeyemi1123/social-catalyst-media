@@ -3,12 +3,22 @@
 Read this at the start of every TikTok and YouTube run. Add a dated entry at the end of every run that studies performance.
 Goal: views up every week; at least 1,000 new YouTube subscribers a month; TikTok followers and business-owner comments up.
 
-## Baseline (23 Dec 2026, from Buffer metrics, @social_catalyst1)
+## RULE FROM OPEYEMI (23 Dec 2026): old videos are NOT a strategy to follow
+Every video published before 23 Dec 2026 (the Feb clothing-brand videos, the Feb talking-presenter videos and the Dec 30-second
+text tip videos) uses an old strategy he no longer wants. Never copy their style, format, hooks or presenter. Their numbers below
+are only the floor the new problem-solving lessons must beat. Learn ONLY from videos published from 23 Dec 2026 onward.
+
+## Links to use everywhere (website and Instagram changed)
+Website https://socialcatalystagency.com · Instagram @socialcataylst7 (https://www.instagram.com/socialcataylst7) ·
+Facebook https://www.facebook.com/profile.php?id=61582648109991 · TikTok @social_catalyst1 · X @socialcatalyst0 · YouTube "Social Catalyst"
+
+## Floor to beat (23 Dec 2026, from Buffer metrics, old videos, @social_catalyst1)
 - Dec 2026 text-on-background tip videos (25-35 s): stuck at ~200-235 views each (TikTok's first test audience), avg watch time 1.3-4.0 s
   (about 8% of the video). Viewers swipe in the first 2 seconds, so TikTok stops pushing them. Shares almost 0, comments 0-1.
 - Best Dec video: "Your page gets visitors but no sales? It's usually one of these 3 things" - 499 views, 4.5 s avg watch, 18 likes, 6 comments.
   Pain stated directly + a number + a question that invites comments.
-- Feb 2026 videos with a talking presenter's face from frame 1 (VEED avatar): 250-950 views, avg watch 2.5-5 s - 2-4x the Dec videos.
+- Old Feb 2026 videos (a face on screen from frame 1): 250-950 views, avg watch 2.5-5 s. Takeaway only: a human in the first frame helps
+  stop the scroll, which the new lessons do with a real-people clip + hook headline. Do NOT bring back the presenter format.
 - "Shopify visits but no sales" (Dec 17): 14 likes / 223 views (6.7% engagement) - money/sales pain topics get reactions.
 - Problem-solving lesson style (illustrations + real people) started 23 Dec 2026: no data yet.
 
