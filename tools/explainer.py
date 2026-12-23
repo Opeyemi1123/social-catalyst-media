@@ -12,6 +12,9 @@ Spec (JSON):
   "out": "explainer.mp4", "voice": "voice.mp3", "words": "words.json",
   "highlights": ["familiarity", "credibility"],          # words drawn in crimson in captions
   "end_card": {"title": "Follow Social Catalyst", "sub": "for more lessons like this"},
+  "hook": {"tag": "BUSINESS OWNERS", "lines": ["Why people like", "your posts but", "never call you"],
+           "accent_lines": 1, "until": "Not because"},   # big headline on screen from frame 0
+
   "beats": [                                             # each beat runs until the next one
     {"at": "A stranger", "clip": "clips/pex-13736547.mp4", "clip_start": 1.0, "zoom": 1.08},
     {"at": "Not because", "props": [ {"kind": "phone", "x": 540, "y": 640, ...}, ... ]}
@@ -561,6 +564,36 @@ def caption_chunks(words, maxw=7):
     return chunks
 
 
+def draw_hook(c, hook, t, on_photo):
+    """Opening headline, fully visible on frame 0 (TikTok's first frame decides the swipe)."""
+    lines = hook["lines"]
+    acc = hook.get("accent_lines", 1)
+    size = hook.get("size", 96)
+    lh = size * 1.12
+    y0 = hook.get("y", 520) - (len(lines) - 1) * lh / 2
+    if hook.get("tag"):
+        tw = text_w(c, hook["tag"], 34) + 56
+        rrect(c, W / 2 - tw / 2, y0 - size - 70, tw, 58, 29)
+        fill(c, CRIMSON)
+        text(c, hook["tag"], W / 2, y0 - size - 30, 34, WHITE)
+    for i, ln in enumerate(lines):
+        col = (PINK if on_photo else CRIMSON) if i >= len(lines) - acc else (WHITE if on_photo else INK)
+        y = y0 + i * lh
+        x = W / 2 - text_w(c, ln, size) / 2
+        if on_photo:
+            c.save()
+            c.select_font_face(FONT, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
+            c.set_font_size(size)
+            c.move_to(x, y)
+            c.text_path(ln)
+            c.set_source_rgba(0, 0, 0, 0.7)
+            c.set_line_width(16)
+            c.set_line_join(cairo.LINE_JOIN_ROUND)
+            c.stroke()
+            c.restore()
+        text(c, ln, x, y, size, col, align="left")
+
+
 def draw_caption(c, chunk, highlights, on_photo):
     words = [w["text"] for w in chunk]
     hl = set()
@@ -686,6 +719,10 @@ def build(spec_path, stills=False):
     cap_times = [(ch[0]["start"] - 0.05, (chunks[i + 1][0]["start"] - 0.05) if i + 1 < len(chunks) else voice_d + 0.2, ch)
                  for i, ch in enumerate(chunks)]
     highlights = spec.get("highlights", [])
+    hook = spec.get("hook")      # {"lines": [...], "accent_lines": 1, "until": phrase|seconds, "tag": "BUSINESS OWNERS"}
+    hook_until = 0.0
+    if hook:
+        hook_until = tl.find(hook["until"], 0) if "until" in hook else 2.6
 
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
     c = cairo.Context(surf)
@@ -809,9 +846,13 @@ def build(spec_path, stills=False):
                             continue
                     DRAW[p["kind"]](c, q, t, 1)
                 c.restore()
+        # opening hook: big on-screen headline from the very first frame (stops the scroll)
+        hook_on = hook is not None and t < hook_until
+        if hook_on:
+            draw_hook(c, hook, t, on_photo)
         # captions
         if t < voice_d + 0.15:
-            for (a0, a1, ch) in cap_times:
+            for (a0, a1, ch) in ([] if hook_on else cap_times):
                 if a0 <= t < a1:
                     draw_caption(c, ch, highlights, on_photo)
                     break
