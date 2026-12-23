@@ -9,8 +9,8 @@ text tip videos) uses an old strategy he no longer wants. Never copy their style
 are only the floor the new problem-solving lessons must beat. Learn ONLY from videos published from 23 Dec 2026 onward.
 
 ## Links to use everywhere (website and Instagram changed)
-Website https://socialcatalystagency.com · Instagram @socialcataylst7 (https://www.instagram.com/socialcataylst7) ·
-Facebook https://www.facebook.com/profile.php?id=61582648109991 · TikTok @social_catalyst1 · X @socialcatalyst0 · YouTube "Social Catalyst"
+Website https://socialcatalystagency.com · Instagram @socialcatalyst5 (https://www.instagram.com/socialcatalyst5; NOT the old @socialcataylst7) ·
+Facebook https://www.facebook.com/people/Social-Catalyst/61582648109991/ · TikTok @social_catalyst1 · X @socialcatalyst0 · YouTube "Social Catalyst"
 
 ## Floor to beat (23 Dec 2026, from Buffer metrics, old videos, @social_catalyst1)
 - Dec 2026 text-on-background tip videos (25-35 s): stuck at ~200-235 views each (TikTok's first test audience), avg watch time 1.3-4.0 s
