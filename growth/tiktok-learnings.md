@@ -28,3 +28,4 @@ Facebook https://www.facebook.com/people/Social-Catalyst/61582648109991/ · TikT
 3. Length: short (30-40 s) vs long (60-90 s): compare views AND avg watch % (avg watch / length).
 
 ## Run log
+- 2026-12-23 (evening) YouTube: first new-strategy lesson live on YouTube: "Why People Like Your Posts But Never Call You" (public, 23 Dec 17:19 UTC). Today's 1 upload used, so the other 2 lessons wait. No comments yet. Note: Windsor's plan serves cached YouTube data only (no on-request refresh), so comments and stats can lag by hours; judge performance after 48 h, not same day.
