@@ -27,8 +27,8 @@ Facebook https://www.facebook.com/people/Social-Catalyst/61582648109991/ · TikT
 2. Hook wording: direct pain + "you" ("Why people like your posts but never call you") vs. a number promise ("3 reasons...").
 3. Length: short (30-40 s) vs long (60-90 s): compare views AND avg watch % (avg watch / length).
 
-4. (Running, 25 Dec) Fast-cut opening: 3 different real people in the first ~3.5 s, on the 7 AM short only. Judge after 24 h against the other
-   7 AM shorts (One Door Rule and Price Signal, both ~3.1 s). Win = avg watch over 4.5 s. If it wins, use it on every video.
+4. (Ready, not live yet) Fast-cut opening: 3 different real people in the first ~3.5 s, used in the DRAFT "The Repeatable Line". When it goes
+   out, judge after 24 h against the 7 AM shorts (~3.1 s). Win = avg watch over 4.5 s.
 
 ## Run log
 - 2026-12-23 (evening) YouTube: first new-strategy lesson live on YouTube: "Why People Like Your Posts But Never Call You" (public, 23 Dec 17:19 UTC). Today's 1 upload used, so the other 2 lessons wait. No comments yet. Note: Windsor's plan serves cached YouTube data only (no on-request refresh), so comments and stats can lag by hours; judge performance after 48 h, not same day.
@@ -45,11 +45,16 @@ Facebook https://www.facebook.com/people/Social-Catalyst/61582648109991/ · TikT
   Comments: 0 on all six. Views are still at the ~200 floor; nothing has beaten 300 yet.
   Tentative read (tiny sample, not proven): long lessons hold more seconds than shorts; Risk Scale had 2 real-people shots in its first ~3 s and a
   worried face with a phone. The headline alone did not help One Door Rule (3.1 s, same as Price Signal without one).
-  Changed today: headline moved below the face on all 3 (spec hook "y": 1250) so the face is visible on frame 0 / the cover; bigger illustrations; a new
-  scene about every 2-3 s; money/sales pain topics. (The headline move applies to all 3, so compare the test video with today's 5 PM short too.)
-  Scheduled: 7 AM "The Repeatable Line" (referrals, 40 s, THE TEST: 3-cut opening) · 12 PM "The Price Bridge" (ghosted after a quote, 86 s; names:
-  Naked Price, Question First, Dressed Price, Easy Next Step) · 5 PM "The Planting Gap" (feast/famine months, 44 s; name: Weekly Seed).
-  Note: it is Christmas Day, so views may be unusual; don't decide the test on today alone.
-  Metaphors used so far: staircase, price scale, leaky bucket, locked door, hallway of doors, risk scale, spotlight, paper plane, river bridge, field.
-  Pexels clips used 25 Dec (don't reuse before 1 Jan): 5359032, 13326145, 7697111, 6202072, 6031853, 9902439, 5438932, 4098950, 9145012, 7556433,
+  DUPLICATE TASK: two identical daily TikTok tasks are switched on (created 11 Dec and 24 Dec) and both ran at 5:08 AM. The 11 Dec task scheduled first,
+  so its 3 videos go out today and this run's 3 were moved to Buffer DRAFTS (not published). Until one task is turned off, check today's
+  scheduled TikTok posts right before creating posts, not only at the start.
+  LIVE today (from the 11 Dec task): 7 AM "The Later Trap" (41 s, hourglass) · 12 PM "The Temperature Match" (67 s, ad audiences,
+  thermometer) · 5 PM "The Named Outcome" (41 s, free consultation, gift box; hook is a number promise, "2 reasons..."). That task's own log
+  entry was not on this branch when this was written. On the 12 PM video the headline sits over the woman's eyes.
+  DRAFTS in Buffer (finished, waiting for Opeyemi): "The Repeatable Line" (referrals, 40 s) · "The Price Bridge" (ghosted after a quote, 86 s; names:
+  Naked Price, Question First, Dressed Price, Easy Next Step) · "The Planting Gap" (busy/quiet months, 44 s; name: Weekly Seed). In the drafts the
+  headline sits below the face (spec hook "y": 1250) so the face is visible on the cover. Don't remake these three topics.
+  Note: Christmas Day, so views may be unusual.
+  Metaphors used so far: staircase, price scale, leaky bucket, locked door, hallway of doors, risk scale, spotlight, hourglass, thermometer, gift box; in drafts: paper plane, river bridge, field.
+  Pexels clips in the 25 Dec drafts (don't reuse for 7 days after they go out; 6031853 is also in today's live 12 PM video): 5359032, 13326145, 7697111, 6202072, 6031853, 9902439, 5438932, 4098950, 9145012, 7556433,
   13929582, 4436877, 6626476, 11915510, 8347250. Used 23-24 Dec: 6670766, 6685167 and others not logged.
