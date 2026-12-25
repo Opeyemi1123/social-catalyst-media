@@ -27,6 +27,29 @@ Facebook https://www.facebook.com/people/Social-Catalyst/61582648109991/ · TikT
 2. Hook wording: direct pain + "you" ("Why people like your posts but never call you") vs. a number promise ("3 reasons...").
 3. Length: short (30-40 s) vs long (60-90 s): compare views AND avg watch % (avg watch / length).
 
+4. (Running, 25 Dec) Fast-cut opening: 3 different real people in the first ~3.5 s, on the 7 AM short only. Judge after 24 h against the other
+   7 AM shorts (One Door Rule and Price Signal, both ~3.1 s). Win = avg watch over 4.5 s. If it wins, use it on every video.
+
 ## Run log
 - 2026-12-23 (evening) YouTube: first new-strategy lesson live on YouTube: "Why People Like Your Posts But Never Call You" (public, 23 Dec 17:19 UTC). Today's 1 upload used, so the other 2 lessons wait. No comments yet. Note: Windsor's plan serves cached YouTube data only (no on-request refresh), so comments and stats can lag by hours; judge performance after 48 h, not same day.
 - 2026-12-24 (morning) YouTube: scheduled "Why Customers Like What You Sell But Still Don't Buy" (Risk Scale long lesson, private until 24 Dec 12:00 PM PT, same time as TikTok). Second upload hit Windsor's 1/day limit, so One Door Rule (7 AM) and Specialist Signal (5 PM) are not on YouTube; neither are 23 Dec's Price Signal, Leaky Bucket and Answer-First lessons (backlog grows by 2 a day on the current plan). No YouTube comments in the last 3 days. Early TikTok read (<24 h, too soon to act on): Price Signal short 191 views, 3.1 s avg watch (~7.5%), 4 likes; Leaky Bucket long 133 views, 4.3 s avg (~6%), 1 share. Both still under the 5 s / 300-view target, so the first 2 seconds are still where viewers drop.
+- 2026-12-25 (morning) TikTok. Metrics refreshed 25 Dec 06:29 UTC, new-style lessons only:
+  | Video | Slot (PT) | Views | Avg watch | % of length | Notes |
+  |---|---|---|---|---|---|
+  | Risk Scale (long, 72 s) | 24 Dec 12 PM | 126 | 6.5 s | 9.0% | under 24 h, early; best hold so far |
+  | Specialist Signal (short, 42 s) | 24 Dec 5 PM | 94 | 4.5 s | 10.7% | under 24 h, early |
+  | Leaky Bucket (long, 72 s) | 23 Dec 12 PM | 203 | 4.3 s | 6.0% | no hook headline, opened on an illustration |
+  | Price Signal (short, 41 s) | 23 Dec 7 AM | 191 | 3.1 s | 7.5% | no hook headline |
+  | One Door Rule (short, 39 s) | 24 Dec 7 AM | 210 | 3.1 s | 7.9% | under 24 h; headline covered the man's face |
+  | Answer-First (short, 42 s) | 23 Dec 5 PM | 1 | n/a | n/a | almost no distribution: exclude from averages, needs a check in the TikTok app |
+  Comments: 0 on all six. Views are still at the ~200 floor; nothing has beaten 300 yet.
+  Tentative read (tiny sample, not proven): long lessons hold more seconds than shorts; Risk Scale had 2 real-people shots in its first ~3 s and a
+  worried face with a phone. The headline alone did not help One Door Rule (3.1 s, same as Price Signal without one).
+  Changed today: headline moved below the face on all 3 (spec hook "y": 1250) so the face is visible on frame 0 / the cover; bigger illustrations; a new
+  scene about every 2-3 s; money/sales pain topics. (The headline move applies to all 3, so compare the test video with today's 5 PM short too.)
+  Scheduled: 7 AM "The Repeatable Line" (referrals, 40 s, THE TEST: 3-cut opening) · 12 PM "The Price Bridge" (ghosted after a quote, 86 s; names:
+  Naked Price, Question First, Dressed Price, Easy Next Step) · 5 PM "The Planting Gap" (feast/famine months, 44 s; name: Weekly Seed).
+  Note: it is Christmas Day, so views may be unusual; don't decide the test on today alone.
+  Metaphors used so far: staircase, price scale, leaky bucket, locked door, hallway of doors, risk scale, spotlight, paper plane, river bridge, field.
+  Pexels clips used 25 Dec (don't reuse before 1 Jan): 5359032, 13326145, 7697111, 6202072, 6031853, 9902439, 5438932, 4098950, 9145012, 7556433,
+  13929582, 4436877, 6626476, 11915510, 8347250. Used 23-24 Dec: 6670766, 6685167 and others not logged.
