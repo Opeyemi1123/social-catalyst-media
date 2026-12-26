@@ -30,6 +30,8 @@ Facebook https://www.facebook.com/people/Social-Catalyst/61582648109991/ · TikT
 4. (Ready, not live yet) Fast-cut opening: 3 different real people in the first ~3.5 s, used in the DRAFT "The Repeatable Line". When it goes
    out, judge after 24 h against the 7 AM shorts (~3.1 s). Win = avg watch over 4.5 s.
 
+5. Long lesson (60-70 s) in the 5 PM slot instead of a short, to separate length from time of day. Win = avg watch over 6 s and more views than the 5 PM shorts (107-130).
+
 ## Run log
 - 2026-12-23 (evening) YouTube: first new-strategy lesson live on YouTube: "Why People Like Your Posts But Never Call You" (public, 23 Dec 17:19 UTC). Today's 1 upload used, so the other 2 lessons wait. No comments yet. Note: Windsor's plan serves cached YouTube data only (no on-request refresh), so comments and stats can lag by hours; judge performance after 48 h, not same day.
 - 2026-12-24 (morning) YouTube: scheduled "Why Customers Like What You Sell But Still Don't Buy" (Risk Scale long lesson, private until 24 Dec 12:00 PM PT, same time as TikTok). Second upload hit Windsor's 1/day limit, so One Door Rule (7 AM) and Specialist Signal (5 PM) are not on YouTube; neither are 23 Dec's Price Signal, Leaky Bucket and Answer-First lessons (backlog grows by 2 a day on the current plan). No YouTube comments in the last 3 days. Early TikTok read (<24 h, too soon to act on): Price Signal short 191 views, 3.1 s avg watch (~7.5%), 4 likes; Leaky Bucket long 133 views, 4.3 s avg (~6%), 1 share. Both still under the 5 s / 300-view target, so the first 2 seconds are still where viewers drop.
@@ -60,4 +62,25 @@ Facebook https://www.facebook.com/people/Social-Catalyst/61582648109991/ · TikT
   13929582, 4436877, 6626476, 11915510, 8347250. Used 23-24 Dec: 6670766, 6685167 and others not logged.
 - 2026-12-25 (morning) YouTube: scheduled "Why Your Facebook Ads Get Views But No Bookings" (Temperature Match long lesson, private until 25 Dec 12:00 PM PT, same as TikTok). Long lesson went first because long lessons hold the most seconds on TikTok so far (Risk Scale 6.5 s vs 3.1 s for 7 AM shorts). Second upload (The Later Trap) hit Windsor's 1/day limit. YouTube backlog not uploaded: Price Signal, Leaky Bucket, Answer-First (23 Dec), One Door Rule, Specialist Signal (24 Dec), Later Trap, Named Outcome (25 Dec). No YouTube comments in the last 3 days (Windsor data is cached only). Title style kept: plain search problem + "Why...".
 - 2026-12-25 (evening) YouTube: no comments in the last 3 days. Windsor's cached 7-day data shows "Why People Like Your Posts But Never Call You" (live since 23 Dec) at only 1 view, and the 24/25 Dec scheduled lessons not yet in the data. Likely cache lag (plan has no on-request refresh), so don't judge YouTube titles yet; recheck Monday. If it is still near 0 by then, YouTube is not testing these Shorts and the hook/first-frame needs fixing before titles matter.
-- 2026-12-26 05:10 PT TikTok: CLAIM. The 24 Dec copy of the daily TikTok task (session 01XTCnhWp64GNnjKghZTUwig) is making today's 3 videos (7 AM, 12 PM, 5 PM PT). If you are the 11 Dec copy running at the same time: don't schedule a second set for 26 Dec.
+- 2026-12-26 (morning, 24 Dec copy of the task) TikTok. Metrics refreshed 26 Dec 05:30 UTC (new-style lessons only):
+  | Video | Slot (PT) | Views | Avg watch | % of length | Notes |
+  |---|---|---|---|---|---|
+  | Temperature Match (long, 67 s) | 25 Dec 12 PM | 284 | 7.8 s | 11.6% | only ~9 h old, provisional; most views and longest hold so far |
+  | Risk Scale (long, 72 s) | 24 Dec 12 PM | 174 | 6.9 s | 9.5% | |
+  | Specialist Signal (short, 42 s) | 24 Dec 5 PM | 130 | 4.7 s | 11.2% | |
+  | Leaky Bucket (long, 72 s) | 23 Dec 12 PM | 204 | 4.3 s | 6.0% | |
+  | Named Outcome (short, 41 s) | 25 Dec 5 PM | 107 | 3.4 s | 8.2% | only ~4 h old |
+  | Price Signal (short, 41 s) | 23 Dec 7 AM | 191 | 3.1 s | 7.5% | |
+  | One Door Rule (short, 39 s) | 24 Dec 7 AM | 211 | 3.1 s | 7.8% | |
+  | Later Trap (short) / Answer-First (short) | 25 Dec 7 AM / 23 Dec 5 PM | 0 / 1 | n/a | n/a | no distribution; check both in the TikTok app |
+  Comments: 0 on all nine. Nothing has passed 300 views yet.
+  Read (small sample): long lessons average more views and hold more seconds than shorts. The two best holds both opened on a face, then cut to a second
+  real-people shot around 3 s. The long ones also all ran at 12 PM, so length and time of day are mixed together.
+  NEXT TEST (not run yet): a long lesson (60-70 s) in the 5 PM slot. Win = avg watch over 6 s and more views than the 5 PM shorts (107-130). It separates length from time of day.
+  DUPLICATE TASK AGAIN: the 11 Dec and 24 Dec copies both ran at 5:08 AM. The 11 Dec copy scheduled at 05:21:22 PT, just before this one, and filled the Buffer queue (10 of 10).
+  LIVE today (11 Dec copy): 7 AM "Mirror Rule" (42 s, homepage we vs you, mirror; three different faces in the opening) · 12 PM "Wallpaper Effect / Angle Rotation" (70 s, ad fatigue,
+  wallpaper) · 5 PM "Sharp Proof" (44 s, vague claims, blurry photo).
+  DRAFTS added by this run (finished, no date, not published): "Discount Ladder / Add, Don't Cut" (46 s, ladder, READY for any slot) · "Same Eyes Problem / New Log Rule / Wood Pile"
+  (81 s, ad fatigue, campfire) · "Mirror Line / After Picture" (66 s, homepage, portrait vs mirror). The last two repeat today's live topics: hold until about 16 Jan 2027.
+  Don't remake these topics. All three open on a face with the headline below the eyes (hook "y" 1270-1290) and cut to a second person within about 4 s.
+  Pexels clips in these drafts: 8632780, 6117605, 6114644, 6689311, 9046237, 7534959, 6201682, 5617431, 6603272, 8360258, 6617461, 6269163, 7125838, 8638175, 7311779, 4035239, 4806668.
