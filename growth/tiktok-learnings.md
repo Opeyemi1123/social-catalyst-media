@@ -109,8 +109,8 @@ Facebook https://www.facebook.com/people/Social-Catalyst/61582648109991/ · TikT
   TODAY'S ONE TEST: long lesson in the 5 PM slot. Judge after 24 h (29 Dec run). Win = avg watch over 6 s and more views than Named Outcome at 5 PM (279).
   Kept: face or hands-at-work opening, headline low in the frame, 2-3 different real people inside the first ~5 s, one- or two-word comment prompt.
   DUPLICATE TASK STILL ON: the 11 Dec and 24 Dec copies both fired at 5:08 AM again. If the other copy also scheduled today, check for more than 3 TikTok posts.
-  ElevenLabs: today's 3 voiceovers cost 1,417 credits; about 9,200 were left before counting the other copy; resets 13 Jan 2027. At ~1,400 a run that is about
-  6 runs, so keep scripts tighter or credits run out before the reset.
+  ElevenLabs: this run's 3 voiceovers cost 1,417 credits and the other copy spent about 1,290 at the same time, leaving 7,892. Resets 13 Jan 2027.
+  With both copies on that is about 3 more days; with one copy, about 5-6 days. Check credits first and keep scripts tight.
   Local-only props drawn today (not in tools/explainer.py): card, smoke alarm, flame, lead form, sieve/bucket, cliff/ramp terrain, brick wall, progress bar.
   Pexels clips used: 8830231, 6706804, 5974542, 8830509 (7 AM) · 7262259, 5923356, 8457701, 7480482, 5717279, 6931299 (12 PM) · 7792232, 3709513, 6789896,
   6700257, 6826662, 7049146, 6127126 (5 PM).
