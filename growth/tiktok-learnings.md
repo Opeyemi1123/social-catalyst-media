@@ -30,7 +30,8 @@ Facebook https://www.facebook.com/people/Social-Catalyst/61582648109991/ · TikT
 4. (Ready, not live yet) Fast-cut opening: 3 different real people in the first ~3.5 s, used in the DRAFT "The Repeatable Line". When it goes
    out, judge after 24 h against the 7 AM shorts (~3.1 s). Win = avg watch over 4.5 s.
 
-5. Long lesson (60-70 s) in the 5 PM slot instead of a short, to separate length from time of day. Win = avg watch over 6 s and more views than the 5 PM shorts (107-130).
+5. (RUNNING: "The Price Cliff", 27 Dec 5 PM) Long lesson (60-70 s) in the 5 PM slot instead of a short, to separate length from time of day. Win = avg watch over 6 s and more views than the 5 PM shorts (107-130).
+6. Next idea: open with one clear face looking into the camera, then cut within 3 s, vs. opening on a person looking down at work.
 
 ## Run log
 - 2026-12-23 (evening) YouTube: first new-strategy lesson live on YouTube: "Why People Like Your Posts But Never Call You" (public, 23 Dec 17:19 UTC). Today's 1 upload used, so the other 2 lessons wait. No comments yet. Note: Windsor's plan serves cached YouTube data only (no on-request refresh), so comments and stats can lag by hours; judge performance after 48 h, not same day.
@@ -86,3 +87,30 @@ Facebook https://www.facebook.com/people/Social-Catalyst/61582648109991/ · TikT
   Pexels clips in these drafts: 8632780, 6117605, 6114644, 6689311, 9046237, 7534959, 6201682, 5617431, 6603272, 8360258, 6617461, 6269163, 7125838, 8638175, 7311779, 4035239, 4806668.
 - 2026-12-26 (morning) YouTube: scheduled "Why Your Facebook Ads Stop Working After a Few Weeks" (Wallpaper / Angle Rotation long lesson, 70 s, private until 26 Dec 12:00 PM PT, same as TikTok). Long lesson first again: Temperature Match (long, 12 PM) is the best TikTok lesson so far (284 views, 7.8 s avg). Second upload (Mirror Rule) hit Windsor's 1/day limit. YouTube backlog not uploaded: Price Signal, Leaky Bucket, Answer-First (23 Dec), One Door Rule, Specialist Signal (24 Dec), Later Trap, Named Outcome (25 Dec), Mirror Rule, Sharp Proof (26 Dec). YouTube now has 3 new lessons live (23, 24, 25 Dec) plus today's scheduled one, all long or 12 PM lessons, so the channel has no new-style SHORT (~40 s) yet to compare against. No YouTube comments in the last 3 days (Windsor cache only; on-request refresh not in plan).
 - 2026-12-26 (evening) YouTube: no comments in the last 3 days (Windsor cache). A video-stats read failed with "daily YouTube API quota of Windsor.ai is used up" (resets midnight PT), so no fresh view counts tonight; Monday's review will be the first real read of YouTube titles. No new topic ideas from comments yet.
+- 2026-12-27 (morning, 24 Dec copy of the task) TikTok. Metrics refreshed 27 Dec 04:31 UTC. Videos 24 h+ old, ranked by views:
+  | Video | Slot (PT) | Views | Avg watch | % of length |
+  |---|---|---|---|---|
+  | Temperature Match (long, 67 s) | 25 Dec 12 PM | 296 | 8.0 s | 11.9% |
+  | Named Outcome (short, 41 s) | 25 Dec 5 PM | 279 | 4.8 s | 11.6% |
+  | One Door Rule (short, 39 s) | 24 Dec 7 AM | 212 | 3.0 s | 7.7% |
+  | Leaky Bucket (long, 72 s) | 23 Dec 12 PM | 204 | 4.3 s | 6.0% |
+  | Price Signal (short, 41 s) | 23 Dec 7 AM | 191 | 3.1 s | 7.5% |
+  | Risk Scale (long, 72 s) | 24 Dec 12 PM | 174 | 6.8 s | 9.5% |
+  | Specialist Signal (short, 42 s) | 24 Dec 5 PM | 130 | 4.7 s | 11.2% |
+  | Later Trap (short) / Answer-First (short) | 25 Dec 7 AM / 23 Dec 5 PM | no metrics / 1 | n/a | n/a |
+  Under 24 h when refreshed (early): Mirror Rule 270 views, 3.4 s · Angle Rotation (long) 239, 4.0 s · Sharp Proof 101, 4.9 s.
+  Comments: 0 on all twelve. Reactions 0-4. Still nothing over 300 views.
+  Read (small sample): the two most-viewed finished videos are both about paying for or offering something and getting no bookings (ads, free
+  consultation). Long is not automatically better: Angle Rotation is long and holds only 4.0 s so far. Views per new video are creeping up
+  (23-24 Dec: 130-212; 25-26 Dec 7 AM/12 PM: 239-296), but holiday days are mixed in.
+  LIVE today (this run's 3, scheduled 05:21 PT; no other TikTok posts were in the queue then):
+  7 AM "Silent Goodbye / Halfway Question" (44 s, unhappy customers leave quietly, smoke alarm) · 12 PM "Cheap Lead Trap / Serious Question /
+  Gold Signal" (79 s, low-quality ad leads, sieve vs bucket) · 5 PM "Price Cliff / Early Word, Honest Reason, Loyal Step" (67 s, raising prices, ramp).
+  TODAY'S ONE TEST: long lesson in the 5 PM slot. Judge after 24 h (29 Dec run). Win = avg watch over 6 s and more views than Named Outcome at 5 PM (279).
+  Kept: face or hands-at-work opening, headline low in the frame, 2-3 different real people inside the first ~5 s, one- or two-word comment prompt.
+  DUPLICATE TASK STILL ON: the 11 Dec and 24 Dec copies both fired at 5:08 AM again. If the other copy also scheduled today, check for more than 3 TikTok posts.
+  ElevenLabs: today's 3 voiceovers cost 1,417 credits; about 9,200 were left before counting the other copy; resets 13 Jan 2027. At ~1,400 a run that is about
+  6 runs, so keep scripts tighter or credits run out before the reset.
+  Local-only props drawn today (not in tools/explainer.py): card, smoke alarm, flame, lead form, sieve/bucket, cliff/ramp terrain, brick wall, progress bar.
+  Pexels clips used: 8830231, 6706804, 5974542, 8830509 (7 AM) · 7262259, 5923356, 8457701, 7480482, 5717279, 6931299 (12 PM) · 7792232, 3709513, 6789896,
+  6700257, 6826662, 7049146, 6127126 (5 PM).
