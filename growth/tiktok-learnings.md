@@ -148,3 +148,15 @@ Facebook https://www.facebook.com/people/Social-Catalyst/61582648109991/ · TikT
   Local-only props drawn today: curtain window, forest trail, signpost, browser page, review card, iceberg, speech bubble, shop, price list.
   Pexels clips in these drafts: 7987956, 8410091, 8496801, 6238179, 9046222 (Curtain) · 18877213, 4052880, 14132569, 4957758, 7660481, 10367206 (Trail) ·
   7148288, 6683942, 6689309, 6193006, 8124056 (Iceberg). Pexels warned that anonymous downloads are close to its limit: download only a few clips per run.
+- 2026-12-28 (morning) YouTube, Monday review. FIRST YOUTUBE BREAKOUT: "Why Your Facebook Lead Ads Bring Leads Who Never Answer" (Cheap Lead Trap, long 79 s, live 27 Dec 12 PM PT)
+  has 987 views in under a day (lifetime counter), 2 likes, 0 comments. The other new lessons: "Why Your Facebook Ads Get Views But No Bookings" 14, "Why Customers Like What You Sell But
+  Still Don't Buy" 8 (92% avg viewed), "Why Your Facebook Ads Stop Working After a Few Weeks" 7, "Why People Like Your Posts But Never Call You" 4. Subscribers still 18 (net 0 this week vs the 250/week target).
+  YouTube Analytics (avg view %, subs per video) lags ~3 days (latest day in it: 25 Dec), so the breakout's hold rate isn't readable yet; recheck Wednesday.
+  Same video did badly on TikTok (76 views, 2.2 s): YouTube and TikTok audiences react differently, so judge each platform on its own numbers.
+  Read (one data point, not proven): the winning title names the exact symptom the owner sees ("leads who never answer"), not a general outcome ("views but no bookings").
+  CHANGES THIS WEEK: (1) YouTube titles name the exact symptom in the owner's words (today: "Why Customers Leave Right Before They Book or Pay"). (2) TikTok task: more lessons on
+  "almost customers who vanish" (leads that go cold, ghosting after a quote, no-shows, people who never reply) with that symptom said in the first line of the voiceover and headline.
+  (3) Keep the 12 PM long lesson first on YouTube for now (the breakout was long); judge again when avg view % arrives.
+  Today: scheduled "Why Customers Leave Right Before They Book or Pay" (Last-Step Surprise, private until 28 Dec 12:00 PM PT). Second upload (Peak Moment Ask, title ready:
+  "How to Get More Reviews From Happy Customers") hit Windsor's 1/day limit. Not on YouTube: Night Shift, Peak Moment Ask (28 Dec) plus the 11 older lessons listed in earlier entries.
+  Comments: none in the last 3 days (cache; on-request refresh not in plan). No new topic ideas from comments.
