@@ -31,7 +31,7 @@ Facebook https://www.facebook.com/people/Social-Catalyst/61582648109991/ · TikT
    out, judge after 24 h against the 7 AM shorts (~3.1 s). Win = avg watch over 4.5 s.
 
 5. (RUNNING: "The Price Cliff", 27 Dec 5 PM) Long lesson (60-70 s) in the 5 PM slot instead of a short, to separate length from time of day. Win = avg watch over 6 s and more views than the 5 PM shorts (107-130).
-6. Next idea: open with one clear face looking into the camera, then cut within 3 s, vs. opening on a person looking down at work.
+6. (READY in draft "Iceberg Menu", 28 Dec; not live yet) Open with one clear face looking into the camera, then cut within 3 s, vs. opening on a person looking down at work.
 
 ## Run log
 - 2026-12-23 (evening) YouTube: first new-strategy lesson live on YouTube: "Why People Like Your Posts But Never Call You" (public, 23 Dec 17:19 UTC). Today's 1 upload used, so the other 2 lessons wait. No comments yet. Note: Windsor's plan serves cached YouTube data only (no on-request refresh), so comments and stats can lag by hours; judge performance after 48 h, not same day.
@@ -116,3 +116,35 @@ Facebook https://www.facebook.com/people/Social-Catalyst/61582648109991/ · TikT
   6700257, 6826662, 7049146, 6127126 (5 PM).
 - 2026-12-27 (morning) YouTube: scheduled "Why Your Facebook Lead Ads Bring Leads Who Never Answer" (Cheap Lead Trap long lesson, 79 s, private until 27 Dec 12:00 PM PT, same as TikTok). Picked first because the two most-viewed TikTok lessons are both "paying/offering but no bookings" topics, and this is the same pain (ads that bring nothing). Second upload (Price Cliff, title ready: "How to Raise Your Prices Without Losing Customers") hit Windsor's 1/day limit. YouTube backlog not uploaded: Price Signal, Leaky Bucket, Answer-First (23 Dec), One Door Rule, Specialist Signal (24 Dec), Later Trap, Named Outcome (25 Dec), Mirror Rule, Sharp Proof (26 Dec), Silent Goodbye, Price Cliff (27 Dec). YouTube now has 5 new-style lessons (23-27 Dec), all 12 PM long ones except the first. No YouTube comments in the last 3 days (Windsor cache only). No new topic ideas from comments yet.
 - 2026-12-27 (evening) YouTube: no comments in the last 3 days (Windsor cache). Fresh read failed again with "daily YouTube API quota of Windsor.ai is used up" (2nd evening in a row; resets midnight PT), so evening runs can't see new comments or views. Morning runs should do the fresh comment read (force_refresh) before uploading. No new topic ideas from comments yet.
+- 2026-12-28 (morning, 24 Dec copy of the task) TikTok, Monday review. Metrics refreshed 28 Dec 03:32 UTC. Lessons made by this task, 24 h+ old at refresh:
+  | Video | Slot (PT) | Views | Avg watch | % of length |
+  |---|---|---|---|---|
+  | Temperature Match (long, 67 s) | 25 Dec 12 PM | 297 | 8.0 s | 11.9% |
+  | Named Outcome (short, 41 s) | 25 Dec 5 PM | 279 | 4.8 s | 11.7% |
+  | Mirror Rule (short, 42 s) | 26 Dec 7 AM | 270 | 3.4 s | 8.2% |
+  | Angle Rotation (long, 70 s) | 26 Dec 12 PM | 263 | 4.0 s | 5.8% |
+  | Sharp Proof (short, 44 s) | 26 Dec 5 PM | 251 | 5.0 s | 11.3% |
+  Older ones unchanged (Risk Scale 174 / 6.9 s, Specialist Signal 130 / 4.7 s, One Door 212 / 3.0 s, Leaky Bucket 204 / 4.3 s, Price Signal 191 / 3.1 s).
+  Under 24 h (too early): Cheap Lead Trap 76 views, 2.2 s · Price Cliff 0 (only ~2.5 h old) · Silent Goodbye 0 (~12.5 h old).
+  WEEK (LA dates, whole channel incl. posts made outside Buffer): 21-27 Dec 31 videos, 4,741 views, 153/video, 3.9 s avg watch (weighted by views), 0 comments.
+  14-20 Dec 13 videos, 2,427 views, 187/video, 2.4 s, 1 comment. Buffer lessons only: 15 videos, 157/video, 4.7 s vs 9 videos, 226/video, 2.4 s.
+  Read: hold time doubled, views per video did NOT improve (partly videos with almost no distribution, partly newest ones still under 24 h). Still nothing over 300.
+  - 5 PM shorts hold steadily at 4.7-5.0 s; 7 AM shorts at 3.0-3.4 s. Topic/opening differ too, so not proven to be the time.
+  - NEAR-ZERO VIDEOS: Answer-First (23 Dec 5 PM) and Later Trap (25 Dec 7 AM) are final at 0-1 views; Silent Goodbye was 0 after 12 h.
+    Buffer shows them all as sent. Cause unknown: needs a look in the TikTok app (under review, private, or restricted).
+  - SECOND POSTING STREAM: about 2 videos a day also reach TikTok from outside Buffer (captions "Follow Social Catalyst for more."), often 5-25 min from ours
+    (27 Dec 12:00 and 12:07; 27 Dec 7:00 and 7:24, both of the latter ~0 views). Two videos minutes apart may compete for the same test audience: not proven.
+  LIVE today (11 Dec copy, scheduled 05:19 PT, filled the Buffer queue to 10 of 10): 7 AM "The Night Shift" (39 s, after-hours messages) · 12 PM "Last-Step
+  Surprise" (76 s, checkout/booking surprises) · 5 PM "Peak Moment Ask" (40 s, getting reviews).
+  DRAFTS added by this run (finished, no date, not published): "Curtain Effect / Starting Price" (40 s, hidden prices, curtain) · "Broken Trail / Echo Headline,
+  One Path Page, Last Step Proof" (78 s, ad clicks but no customers, forest trail; same pain as the best performer Temperature Match) · "Iceberg Menu / One More Line"
+  (44 s, customers don't know what else you sell, iceberg). Don't remake these topics.
+  TEST BUILT INTO "Iceberg Menu": opens on a face looking straight into the camera, cut at 2 s to a second person. Post it at 5 PM and judge after 24 h.
+  Win = avg watch over 5.5 s (5 PM shorts so far 4.7-5.0 s) and more than 279 views.
+  Still to judge on 29 Dec: Price Cliff (long at 5 PM).
+  UNUSED DRAFTS: 12 finished videos now sit in Buffer (25, 26, 27, 28 Dec). When credits run out, these can go out without new voiceovers if Opeyemi agrees.
+  DUPLICATE TASK STILL ON. ElevenLabs: 4,530 credits left after both copies ran (about 2,350 used today between them). Under 2 days with both on, 3-4 with one. Resets 13 Jan 2027.
+  Voiceover tip: creative_get_flow_run_status already returns word timings for most short clips.
+  Local-only props drawn today: curtain window, forest trail, signpost, browser page, review card, iceberg, speech bubble, shop, price list.
+  Pexels clips in these drafts: 7987956, 8410091, 8496801, 6238179, 9046222 (Curtain) · 18877213, 4052880, 14132569, 4957758, 7660481, 10367206 (Trail) ·
+  7148288, 6683942, 6689309, 6193006, 8124056 (Iceberg). Pexels warned that anonymous downloads are close to its limit: download only a few clips per run.
