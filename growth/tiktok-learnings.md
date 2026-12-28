@@ -22,6 +22,22 @@ Facebook https://www.facebook.com/people/Social-Catalyst/61582648109991/ · TikT
 - "Shopify visits but no sales" (Dec 17): 14 likes / 223 views (6.7% engagement) - money/sales pain topics get reactions.
 - Problem-solving lesson style (illustrations + real people) started 23 Dec 2026: no data yet.
 
+## WINNER TO BUILD ON (Opeyemi, 28 Dec 2026): double down on what breaks out
+"Why Your Facebook Lead Ads Bring Leads Who Never Answer" got 987 YouTube views in its first day, when the other new lessons got 4-14.
+Opeyemi's rule: when a video breaks out, treat it as knowledge and build around it straight away. Make new variations of the topic,
+each from a different angle with its own idea. Never re-post the same video or copy it.
+The winning niche is LEADS AND ENQUIRIES THAT GO SILENT: the owner paid for or got the enquiry, and then the person never answers, never books or disappears.
+The winning title pattern is "Why Your [Facebook lead ads / form / DMs / quote] [exact thing the owner sees go wrong]". Name the platform, then the symptom in the owner's own words.
+- TikTok task: make at least 1 of the 3 daily lessons in this niche until it stops winning, and put the symptom in the headline and the first spoken line.
+  Topic queue (do not remake topics that already exist): why leads don't answer when you call them back; why your lead form brings fake numbers
+  and wrong emails; why people ask "how much?" and then disappear; why Instagram DMs never turn into bookings; why people fill in your form but
+  never book the appointment; why leads go cold if you reply the next day.
+- YouTube task: on each run, upload lessons in this niche BEFORE the day's other lessons, including finished backlog lessons that are already live on TikTok.
+  Queue with titles ready: Later Trap (25 Dec) "Why Leads Say They'll Book Later and Never Come Back" / Night Shift (28 Dec) "Why Leads Who Message
+  After Hours Never Book" / Named Outcome (25 Dec) "Why Nobody Books Your Free Consultation". Unpublished Buffer drafts in the same niche, waiting for Opeyemi's OK:
+  The Price Bridge "Why Customers Ghost You After You Send a Quote" and Broken Trail "Why Your Ads Get Clicks But Your Page Gets No Sales".
+- A niche counts as still winning while its new uploads beat the channel's other new lessons on views. If 3 uploads in a row don't, go back to the normal order.
+
 ## What we're testing next (one change at a time)
 1. Opening hook headline on screen from frame 0 over a real person's face (added to tools/explainer.py as spec "hook"). Measure: avg watch time > 5 s and views > 300.
 2. Hook wording: direct pain + "you" ("Why people like your posts but never call you") vs. a number promise ("3 reasons...").
