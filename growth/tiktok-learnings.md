@@ -46,8 +46,9 @@ The winning title pattern is "Why Your [Facebook lead ads / form / DMs / quote] 
 4. (Ready, not live yet) Fast-cut opening: 3 different real people in the first ~3.5 s, used in the DRAFT "The Repeatable Line". When it goes
    out, judge after 24 h against the 7 AM shorts (~3.1 s). Win = avg watch over 4.5 s.
 
-5. (RUNNING: "The Price Cliff", 27 Dec 5 PM) Long lesson (60-70 s) in the 5 PM slot instead of a short, to separate length from time of day. Win = avg watch over 6 s and more views than the 5 PM shorts (107-130).
+5. (INCONCLUSIVE 29 Dec: Price Cliff got 6 views; re-run later) Long lesson (60-70 s) in the 5 PM slot instead of a short, to separate length from time of day. Win = avg watch over 6 s and more views than the 5 PM shorts (107-130).
 6. (READY in draft "Iceberg Menu", 28 Dec; not live yet) Open with one clear face looking into the camera, then cut within 3 s, vs. opening on a person looking down at work.
+7. (RUNNING from 29 Dec) Morning short at 10-10:30 AM PT instead of 7 AM: 5 of 8 videos posted 7-8 AM since 23 Dec got 0-2 views. Win = no near-zero videos over about 5 days.
 
 ## Run log
 - 2026-12-23 (evening) YouTube: first new-strategy lesson live on YouTube: "Why People Like Your Posts But Never Call You" (public, 23 Dec 17:19 UTC). Today's 1 upload used, so the other 2 lessons wait. No comments yet. Note: Windsor's plan serves cached YouTube data only (no on-request refresh), so comments and stats can lag by hours; judge performance after 48 h, not same day.
@@ -176,3 +177,27 @@ The winning title pattern is "Why Your [Facebook lead ads / form / DMs / quote] 
   Today: scheduled "Why Customers Leave Right Before They Book or Pay" (Last-Step Surprise, private until 28 Dec 12:00 PM PT). Second upload (Peak Moment Ask, title ready:
   "How to Get More Reviews From Happy Customers") hit Windsor's 1/day limit. Not on YouTube: Night Shift, Peak Moment Ask (28 Dec) plus the 11 older lessons listed in earlier entries.
   Comments: none in the last 3 days (cache; on-request refresh not in plan). No new topic ideas from comments.
+- 2026-12-29 (morning, 24 Dec copy of the task) TikTok. Metrics refreshed 29 Dec 02:34 UTC. New since yesterday:
+  | Video | Slot (PT) | Views | Avg watch | Notes |
+  |---|---|---|---|---|
+  | "January enquiries" (63 s, posted outside Buffer) | 27 Dec 12:07 PM | 485 | 3.9 s | most views of any video since 23 Dec; timely January topic |
+  | Cheap Lead Trap (long, 79 s) | 27 Dec 12 PM | 225 | 2.3 s | the YouTube winner; weak hold on TikTok |
+  | Price Cliff (long, 67 s) | 27 Dec 5 PM | 6 | 3.4 s | almost no distribution |
+  | Silent Goodbye (short) | 27 Dec 7 AM | 0 | n/a | no distribution, final |
+  Best Buffer lessons unchanged: Temperature Match 297 / 8.0 s, Named Outcome 279 / 4.9 s, Mirror Rule 270 / 3.4 s. Worst: Silent Goodbye 0, Later Trap 0, Answer-First 1, Price Cliff 6.
+  Under 24 h (early): Last-Step Surprise 181 / 6.6 s, Peak Moment Ask 75 / 7.3 s (1.5 h old), Night Shift 1 view after 11 h. Comments: 0 on all 30.
+  TEST 5 RESULT (long at 5 PM): INCONCLUSIVE. Price Cliff got 6 views, so it says nothing about length. Re-run it on a day with normal distribution.
+  MAIN FINDING, near-zero videos by posting time (all posts since 23 Dec, inside and outside Buffer): 7-8 AM PT: 5 of 8 got 0-2 views (one of them still under 24 h).
+  10:30 AM-1 PM PT: 0 of 13. 5 PM PT: 2 of 8 (6 or fewer views). Small sample and the cause is unknown, but 7 AM is the weakest slot.
+  CHANGE: move the morning short from 7 AM to 10-10:30 AM. The 11 Dec copy also used 10 AM today.
+  TODAY'S ONE TEST: the morning short at 10 AM instead of 7 AM ("Lit Window Rule"). Judge after 24 h, then over about 5 days. Win = no near-zero videos and at least 200 views each.
+  LIVE today (11 Dec copy, scheduled 05:19:43 PT, about 10 s before this run could): 10 AM "Lit Window Rule" (41 s, Google profile) · 12 PM "Warm Window / Heads-Up Text / Second Door"
+  (63 s, leads who don't pick up) · 5 PM "Baton Rule" (42 s, form enquiries that never book).
+  DRAFTS added by this run (finished, no date, not published): "DM Roundabout / Two-Exit Question" (44 s, Instagram DMs that never become bookings, roundabout; new topic, READY for any slot) ·
+  "Stranger's Knock / Warm Knock" (41 s, leads who don't pick up) · "Dropped Baton / Dead-End Thank You, Human Hello, Running Start" (77 s, forms that never book).
+  The last two repeat today's live topics: hold until about 19 Jan 2027. Don't remake these topics.
+  Local-only props drawn today: house with a knocking visitor, roundabout with exits, running track with baton, time-slot picker, folded map, barrier.
+  Pexels clips in these drafts: 7643472, 7709313, 7592117, 8426324 (Knock) · 13801242, 10374913, 6781972, 7224510, 6031850, 6100414 (Baton) · 7252525, 9046224, 5717099, 8141399 (DM).
+  UNUSED DRAFTS: 15 finished TikTok videos now sit in Buffer.
+  CREDITS ALMOST GONE: 1,462 left after both copies ran (this run's 3 voiceovers cost 1,230). That is one more run of 3 videos, and not enough if both copies run on 30 Dec. Resets 13 Jan 2027.
+  BOTH COPIES PICK THE SAME TOPICS from the queue above. Before any voiceover, check Buffer for scheduled posts AND today's new drafts; the other copy finishes at about 05:20 PT.
