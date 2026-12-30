@@ -216,7 +216,7 @@ The winning title pattern is "Why Your [Facebook lead ads / form / DMs / quote] 
   | Warm Window (long, 63 s) | 29 Dec 12 PM | 53 | 5.9 s | 9.4% | only ~5.5 h old |
   | Baton Rule (short, 42 s) | 29 Dec 5 PM | 43 | 3.6 s | 8.6% | under 1 h old |
   Top overall unchanged: January enquiries 485 / 4.0 s, Temperature Match 297 / 8.0 s, Named Outcome 279 / 4.9 s. Nothing made by this task is over 300 yet.
-  Read: hold is improving (the last 4 lessons with 200+ views held 5.0-6.6 s, against 3.0-4.3 s for most of 23-26 Dec) but views stay near 215. Small sample.
+  Read: hold is improving on the latest lessons (28-29 Dec: the 3 with 200+ views held 5.0-6.6 s; 27 Dec's Cheap Lead Trap held 2.3 s) but views stay near 215. Small sample.
   TEST 7 (morning short at 10 AM, not 7 AM): good first sign, 217 views in ~7.5 h, against 2 for Night Shift at 7 AM the day before. Kept at 10 AM.
   SCHEDULED today (2 videos, not 3, see credits): 10 AM "Forgotten Drawer / Second Look" (30 s, old enquiries for a slow January, filing drawer) ·
   12 PM "Empty Envelope / One New Thing, One-Word Reply, Kind Close" (61 s, follow-up messages that get no reply, envelope; winning niche). Don't remake these topics.
