@@ -50,6 +50,9 @@ The winning title pattern is "Why Your [Facebook lead ads / form / DMs / quote] 
 6. (READY in draft "Iceberg Menu", 28 Dec; not live yet) Open with one clear face looking into the camera, then cut within 3 s, vs. opening on a person looking down at work.
 7. (RUNNING from 29 Dec) Morning short at 10-10:30 AM PT instead of 7 AM: 5 of 8 videos posted 7-8 AM since 23 Dec got 0-2 views. Win = no near-zero videos over about 5 days.
 
+8. (RUNNING from 30 Dec) Quote-the-message hook: open on the exact words the owner types ("Just checking in") as headline and first spoken line,
+   instead of naming the problem. In "Empty Envelope" (12 PM long). Win = avg watch over 6.6 s (Last-Step Surprise, latest 12 PM long) and more than 225 views.
+
 ## Run log
 - 2026-12-23 (evening) YouTube: first new-strategy lesson live on YouTube: "Why People Like Your Posts But Never Call You" (public, 23 Dec 17:19 UTC). Today's 1 upload used, so the other 2 lessons wait. No comments yet. Note: Windsor's plan serves cached YouTube data only (no on-request refresh), so comments and stats can lag by hours; judge performance after 48 h, not same day.
 - 2026-12-24 (morning) YouTube: scheduled "Why Customers Like What You Sell But Still Don't Buy" (Risk Scale long lesson, private until 24 Dec 12:00 PM PT, same time as TikTok). Second upload hit Windsor's 1/day limit, so One Door Rule (7 AM) and Specialist Signal (5 PM) are not on YouTube; neither are 23 Dec's Price Signal, Leaky Bucket and Answer-First lessons (backlog grows by 2 a day on the current plan). No YouTube comments in the last 3 days. Early TikTok read (<24 h, too soon to act on): Price Signal short 191 views, 3.1 s avg watch (~7.5%), 4 likes; Leaky Bucket long 133 views, 4.3 s avg (~6%), 1 share. Both still under the 5 s / 300-view target, so the first 2 seconds are still where viewers drop.
@@ -203,3 +206,25 @@ The winning title pattern is "Why Your [Facebook lead ads / form / DMs / quote] 
   BOTH COPIES PICK THE SAME TOPICS from the queue above. Before any voiceover, check Buffer for scheduled posts AND today's new drafts; the other copy finishes at about 05:20 PT.
 - 2026-12-29 (morning) YouTube: scheduled "Why Your Leads Don't Answer When You Call Them Back" (Warm Window / Heads-Up Text / Second Door long lesson, 63 s, private until 29 Dec 12:00 PM PT, same as TikTok). Picked first because it sits in the winning niche (leads that go silent) and is the 12 PM long slot, like the breakout. Title follows the winner pattern: "Why Your [leads] [exact symptom]". Second upload (Baton Rule, title ready: "Why People Fill In Your Form But Never Book", also in the niche) hit Windsor's 1/day limit. Next niche uploads in order: Baton Rule, Night Shift ("Why Leads Who Message After Hours Never Book"), Later Trap, Named Outcome. Windsor's cached 30-day read still doesn't list Cheap Lead Trap or Last-Step Surprise (analytics lag), so their YouTube numbers aren't readable today. Comments: none in the last 3 days (cache; on-request refresh not in plan). No new topic ideas from comments.
 - 2026-12-29 (evening) YouTube: no comments in the last 3 days (Windsor cache; on-request refresh not in plan). Video read failed again with "daily YouTube API quota of Windsor.ai is used up" (3rd evening running; resets midnight PT), so evening runs can't read views. Pattern holds: morning runs are the only reliable time for YouTube reads. No new topic ideas from comments.
+- 2026-12-30 (morning, 24 Dec copy of the task) TikTok. Metrics refreshed 30 Dec 01:34 UTC. New since yesterday:
+  | Video | Slot (PT) | Views | Avg watch | % of length | Notes |
+  |---|---|---|---|---|---|
+  | Last-Step Surprise (long, 76 s) | 28 Dec 12 PM | 217 | 6.6 s | 8.7% | 3rd-best hold of the lessons with 100+ views |
+  | Peak Moment Ask (short, 40 s) | 28 Dec 5 PM | 214 | 5.6 s | 13.8% | best % held of any lesson with 100+ views |
+  | Night Shift (short, 39 s) | 28 Dec 7 AM | 2 | 5.5 s | n/a | almost no distribution, final; 1 comment, first since 23 Dec |
+  | Lit Window Rule (short, 41 s) | 29 Dec 10 AM | 217 | 5.0 s | 12.2% | only ~7.5 h old, provisional |
+  | Warm Window (long, 63 s) | 29 Dec 12 PM | 53 | 5.9 s | 9.4% | only ~5.5 h old |
+  | Baton Rule (short, 42 s) | 29 Dec 5 PM | 43 | 3.6 s | 8.6% | under 1 h old |
+  Top overall unchanged: January enquiries 485 / 4.0 s, Temperature Match 297 / 8.0 s, Named Outcome 279 / 4.9 s. Nothing made by this task is over 300 yet.
+  Read: hold is improving (the last 4 lessons with 200+ views held 5.0-6.6 s, against 3.0-4.3 s for most of 23-26 Dec) but views stay near 215. Small sample.
+  TEST 7 (morning short at 10 AM, not 7 AM): good first sign, 217 views in ~7.5 h, against 2 for Night Shift at 7 AM the day before. Kept at 10 AM.
+  SCHEDULED today (2 videos, not 3, see credits): 10 AM "Forgotten Drawer / Second Look" (30 s, old enquiries for a slow January, filing drawer) ·
+  12 PM "Empty Envelope / One New Thing, One-Word Reply, Kind Close" (61 s, follow-up messages that get no reply, envelope; winning niche). Don't remake these topics.
+  Why these: the January topic has the most views since 23 Dec, and the leads-that-go-silent niche is Opeyemi's rule. Both were chosen outside the shared queue so the other copy wouldn't duplicate them.
+  TODAY'S ONE TEST: test 8, the quote-the-message hook in Empty Envelope. Judge after 24 h.
+  CREDITS GONE: 662 left at the start, 648 spent on these 2 voiceovers, about 14 left. No new voiceovers until the reset on 13 Jan 2027 unless Opeyemi adds credits.
+  Until then the only way to keep posting is the 15 finished Buffer drafts, which need Opeyemi's OK. "DM Roundabout" (44 s) is the first to use.
+  With no credits and no OK, new runs can only study numbers and log them: never post without a voiceover.
+  DUPLICATE TASK STILL ON (11 Dec copy fired 30 s after this one).
+  Local-only props drawn today: envelope with rising cards, filing drawer, clock, two-button choice.
+  Pexels clips used: 6032156, 6698951, 7413786 (Drawer) · 4437371, 6689671, 9370458, 8632782, 5983649 (Envelope).
