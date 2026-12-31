@@ -229,3 +229,27 @@ The winning title pattern is "Why Your [Facebook lead ads / form / DMs / quote] 
   Local-only props drawn today: envelope with rising cards, filing drawer, clock, two-button choice.
   Pexels clips used: 6032156, 6698951, 7413786 (Drawer) · 4437371, 6689671, 9370458, 8632782, 5983649 (Envelope).
 - 2026-12-30 (morning) YouTube: scheduled "Why Leads Stop Replying to Your Follow-Up Messages" (Empty Envelope long lesson, 61 s, private until 30 Dec 12:00 PM PT, same as TikTok). First because it is the 12 PM long slot and in the winning niche (leads that go silent); title keeps the "Why [leads] [exact symptom]" pattern. Second upload (Forgotten Drawer, title ready: "Slow January? Message Your Old Enquiries First") hit Windsor's 1/day limit. Cheap Lead Trap still the only breakout (980 views, cached lifetime read); the other new lessons 4-14 views. Last-Step Surprise and Warm Window still not in Windsor's video read (lag). Not on YouTube yet, in order: Forgotten Drawer (timely until mid-January), Baton Rule, Night Shift, Peak Moment Ask, Lit Window Rule. Comments: none in the last 3 days (cache; on-request refresh not in plan). No new topic ideas from comments.
+- 2026-12-31 (morning) TikTok. NO VIDEOS MADE OR SCHEDULED: ElevenLabs has 14 credits left of 34,586 (resets 13 Jan 2027, 11:27 UTC). Rule: never post without a voiceover. The 15 finished
+  Buffer drafts were left untouched because Opeyemi has not OK'd them. Metrics refreshed 31 Dec 00:35 UTC. New since yesterday:
+  | Video | Slot (PT) | Views | Avg watch | % of length | Notes |
+  |---|---|---|---|---|---|
+  | Baton Rule (short, 42 s) | 29 Dec 5 PM | 231 | 4.4 s | 10.6% | ~24 h old |
+  | Lit Window Rule (short, 41 s) | 29 Dec 10 AM | 218 | 5.1 s | 12.4% | final-ish |
+  | Peak Moment Ask (short, 40 s) | 28 Dec 5 PM | 216 | 5.6 s | 13.9% | still the best % held of lessons with 100+ views |
+  | Warm Window (long, 63 s) | 29 Dec 12 PM | 91 | 6.0 s | 9.4% | 1 comment; held people but barely pushed |
+  | Forgotten Drawer (short, 30 s) | 30 Dec 10 AM | 232 | 3.9 s | 13.1% | only ~6.5 h old, provisional |
+  | Empty Envelope (long, 61 s) | 30 Dec 12 PM | 123 | 6.9 s | 11.2% | only ~4.5 h old, provisional |
+  Top overall unchanged: January enquiries 487 / 4.0 s, Temperature Match 297 / 8.0 s, Named Outcome 279 / 4.9 s. Worst: Later Trap 0, Silent Goodbye 0, Night Shift 2, Price Cliff 6.
+  Read (small sample):
+  - The "leads that go silent" niche is NOT winning on TikTok. Cheap Lead Trap 225, Night Shift 2, Warm Window 91, Baton 231, against 214-218 for the other lessons on the same days.
+    By the 3-in-a-row rule, TikTok can go back to the normal topic order. Keep the niche first on YouTube, where the breakout happened.
+  - Test 7 (10 AM instead of 7 AM): 2 of 2 videos got normal distribution (218, 232). Keep 10 AM; needs about 3 more to call.
+  - Test 8 (quote-the-message hook, Empty Envelope): NOT DECIDED. 6.9 s is just over the 6.6 s target but views are early. Judge on the next run.
+  - Hold is better than the old videos (4-7 s against ~2 s), but views stay at the ~200-230 floor. Better hold alone has not lifted reach yet.
+  TODAY'S TEST: none, nothing was posted.
+  WAITING FOR OPEYEMI: add ElevenLabs credits, or OK the drafts. 11 of the 15 can go out now (1 a day covers 31 Dec-10 Jan). Hold the 4 that repeat live topics:
+  Stranger's Knock, Dropped Baton (until ~19 Jan), Mirror Line, Same Eyes Problem (until ~16 Jan).
+  Suggested order: Price Bridge (6b2e6daf20526577bb5a37c8) · Planting Gap (6b2e6daf73b72b98a4aed142, fits a slow January) · DM Roundabout (6b33b38883506ddaddbc80b5) ·
+  Broken Trail (6b32622708f19e7bb3fd63b4) · Anchor Package (6b31117cbdeb193644b6b9ed) · Iceberg Menu (6b3262270ccd8b28dfbec4d4) · Curtain Effect (6b32622720fdbc28000bbd20) ·
+  Full Jar (6b3111aae1a66c0620c3d180) · Discount Ladder (6b2fbf7920526577bbcc02fc) · Reply Test (6b311112099bea9d03067dde) · Repeatable Line (6b2e6daeb153ef714d2c2584).
+  Until one of those happens, runs should only study, log and report. YouTube has no new TikTok lesson today; its backlog (Forgotten Drawer, Baton Rule, Night Shift...) can still go out.
