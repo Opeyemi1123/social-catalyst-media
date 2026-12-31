@@ -1,0 +1,68 @@
+[
+ {
+  "photo": "batch/salon.jpg",
+  "out": "batch/f1.jpg",
+  "headline": "Someone asked your price under your ad. Nobody replied.",
+  "accent_lines": 1,
+  "hsize": 74,
+  "sub": "Ad comments are public sales chats.",
+  "cta": "Free ad check: DM us ADS",
+  "text_pos": "bottom",
+  "focus_y": 0.12
+ },
+ {
+  "photo": "batch/pottery.jpg",
+  "out": "batch/f2.jpg",
+  "headline": "A new logo won't fill an empty diary.",
+  "accent_lines": 1,
+  "hsize": 80,
+  "sub": "Myth: rebrand first. Fact: people book proof.",
+  "cta": "Free page review: DM us REVIEW",
+  "text_pos": "bottom",
+  "focus_y": 0.5
+ },
+ {
+  "photo": "batch/team.jpg",
+  "out": "batch/f3.jpg",
+  "headline": "Before they pick an agent, they pick a website.",
+  "accent_lines": 1,
+  "hsize": 76,
+  "sub": "Client work: real estate sites we designed.",
+  "cta": "Free website check: DM us WEBSITE",
+  "text_pos": "bottom",
+  "focus_y": 0.0
+ },
+ {
+  "photo": "batch/cleaners.jpg",
+  "out": "batch/f4.jpg",
+  "headline": "A review that names the job sells the next one.",
+  "accent_lines": 1,
+  "hsize": 76,
+  "sub": "Ask clients to name the service and area.",
+  "cta": "Free page review: DM us REVIEW",
+  "text_pos": "bottom",
+  "focus_y": 0.1
+ },
+ {
+  "photo": "batch/kitchen.jpg",
+  "out": "batch/f5.jpg",
+  "headline": "They tapped your number. Nothing happened.",
+  "accent_lines": 1,
+  "hsize": 80,
+  "sub": "Make every number dial in one tap.",
+  "cta": "Free website check: DM us WEBSITE",
+  "text_pos": "bottom",
+  "focus_y": 0.5
+ },
+ {
+  "photo": "batch/sofa.jpg",
+  "out": "batch/f6.jpg",
+  "headline": "Somewhere on your website, a ready client gives up.",
+  "accent_lines": 1,
+  "hsize": 74,
+  "sub": "Send the link. We'll show you the exact spot.",
+  "cta": "Free website check: DM us WEBSITE",
+  "text_pos": "bottom",
+  "focus_y": 0.15
+ }
+]
