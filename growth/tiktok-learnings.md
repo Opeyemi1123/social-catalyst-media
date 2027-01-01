@@ -50,7 +50,7 @@ The winning title pattern is "Why Your [Facebook lead ads / form / DMs / quote] 
 6. (READY in draft "Iceberg Menu", 28 Dec; not live yet) Open with one clear face looking into the camera, then cut within 3 s, vs. opening on a person looking down at work.
 7. (RUNNING from 29 Dec) Morning short at 10-10:30 AM PT instead of 7 AM: 5 of 8 videos posted 7-8 AM since 23 Dec got 0-2 views. Win = no near-zero videos over about 5 days.
 
-8. (RUNNING from 30 Dec) Quote-the-message hook: open on the exact words the owner types ("Just checking in") as headline and first spoken line,
+8. (WON narrowly, 1 Jan: 229 views, 7.1 s; one video only, repeat once to confirm) Quote-the-message hook: open on the exact words the owner types ("Just checking in") as headline and first spoken line,
    instead of naming the problem. In "Empty Envelope" (12 PM long). Win = avg watch over 6.6 s (Last-Step Surprise, latest 12 PM long) and more than 225 views.
 
 ## Run log
@@ -254,3 +254,19 @@ The winning title pattern is "Why Your [Facebook lead ads / form / DMs / quote] 
   Full Jar (6b3111aae1a66c0620c3d180) · Discount Ladder (6b2fbf7920526577bbcc02fc) · Reply Test (6b311112099bea9d03067dde) · Repeatable Line (6b2e6daeb153ef714d2c2584).
   Until one of those happens, runs should only study, log and report. YouTube has no new TikTok lesson today; its backlog (Forgotten Drawer, Baton Rule, Night Shift...) can still go out.
 - 2026-12-31 (morning) YouTube: no TikTok lesson today (no voiceover credits), so the 1 daily upload went to the backlog: "Slow January? Message Your Old Enquiries First" (Forgotten Drawer, 30 s, public now, Ja8lDOsHnFk). Picked because the January topic is the most-viewed on TikTok and is timely only until mid-January. Second upload (Baton Rule, "Why People Fill In Your Form But Never Book") hit Windsor's 1/day limit again. Cached read: Cheap Lead Trap ("Why Your Facebook Lead Ads Bring Leads Who Never Answer") still climbing, 1,229 views (980 yesterday); "Why Customers Leave Right Before They Book or Pay" now shows 0 views after ~2.5 days, and the other new lessons 4-14. One breakout out of eight, so the "Why your leads [exact symptom]" title pattern is still a single data point. Warm Window and Empty Envelope not in Windsor's read yet (lag). Backlog not on YouTube yet, in order: Baton Rule, Night Shift, Peak Moment Ask, Lit Window Rule. Comments: none in the last 3 days (cache; on-request refresh not in plan). No new topic ideas from comments.
+- 2027-01-01 (morning, 24 Dec copy of the task) TikTok. NO VIDEOS MADE OR SCHEDULED: ElevenLabs still has 14 credits (resets 13 Jan 2027, 11:27 UTC), and no OK from Opeyemi for the finished
+  drafts was found, so they were left untouched. Nothing posted on 31 Dec either. Metrics refreshed 31 Dec 23:38 UTC, all videos 24 h+ old:
+  | Video | Slot (PT) | Views | Avg watch | % of length | Comments |
+  |---|---|---|---|---|---|
+  | Forgotten Drawer (short, 30 s) | 30 Dec 10 AM | 233 | 3.9 s | 13% | 0 |
+  | Baton Rule (short, 42 s) | 29 Dec 5 PM | 231 | 4.4 s | 11% | 0 |
+  | Empty Envelope (long, 61 s) | 30 Dec 12 PM | 229 | 7.1 s | 12% | 1 |
+  | Warm Window (long, 63 s) | 29 Dec 12 PM | 91 | 6.0 s | 10% | 1 |
+  Top overall: January enquiries 489 / 4.0 s, Temperature Match 297 / 8.0 s, Named Outcome 279 / 4.9 s. Worst: Later Trap 0, Silent Goodbye 0, Answer-First 1, Night Shift 2.
+  - TEST 8 DECIDED, narrow win: the quote-the-message hook held 7.1 s (target over 6.6) with 229 views (target over 225). Second-longest hold of the lessons with 90+ views. Use it again once to confirm.
+  - TEST 3 (length), Buffer lessons with 90+ views: 8 long average 213 views / 5.6 s; 10 short average 223 views / 4.3 s. Long holds about 1.3 s more but does not bring more views.
+  - TEST 7 (10 AM): still 2 of 2 normal (218, 233). Nothing new to judge.
+  - Views have stayed at about 215-235 whatever the hold (3.9 to 7.1 s), so topic is the better lever to test next: the only recent video near 500 was the timely January one.
+  TODAY'S TEST: none, nothing was posted. NEXT TEST when posting restarts: a timely January topic. "Planting Gap" (draft, slow months) fits; win = over 300 views after 24 h.
+  CREDIT MATHS: one run of 3 videos costs about 1,230-1,420 credits. The 34,586 monthly limit covers about 24-28 runs with one copy of the task, about half that with both on. Both copies are still on.
+  If Opeyemi OKs drafts, post Planting Gap first (January is timely), then Price Bridge, DM Roundabout and the rest of the 31 Dec order.
